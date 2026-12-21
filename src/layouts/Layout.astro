@@ -1,23 +1,40 @@
+---
+import {contacts, identity, navigation} from '../data/portfolio';
+import '../styles/site.css';
+interface Props {
+    title: string;
+    description?: string
+}
+const {title, description = identity.intro} = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" content={description}/>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+    <title>{title === identity.name ? title : `${title} · ${identity.name}`}</title>
+</head>
+<body>
+<a href="#contenu" class="skip">Aller au contenu</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="/"><span class="monogram" aria-hidden="true">{identity.initials}</span>{identity.name}
+        </a>
+        <nav aria-label="Navigation principale">{navigation.map(({label, href}) => (
+                <a href={href}
+                   aria-current={path === href ? 'page' : path.startsWith(href + '/') ? 'location' : undefined}>{label}</a>
+        ))}</nav>
+    </div>
+</header>
+<main id="contenu" tabindex="-1" class="wrap">
+    <slot/>
+</main>
+<footer class="wrap site-footer">
+    <span>{identity.copyright}</span>
+    <nav aria-label="Liens de contact">{contacts.map(({label, href}) => <a href={href}>{label}</a>)}</nav>
+</footer>
+</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

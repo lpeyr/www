@@ -1,0 +1,43 @@
+---
+import {knowledge, skillGroups} from '../data/skills';
+---
+<dl class="info-list">
+    {Object.entries(skillGroups).map(([group, skills]) => (
+            <div>
+                <dt>{group}</dt>
+                <dd>
+                    <ul class="skill-list">
+                        {skills.map(({name, icon}) => (
+                                <li>{icon &&
+                                        <img src={`/icons/skills/${icon}`} width="20" height="20" alt=""/>}{name}</li>
+                        ))}
+                    </ul>
+                </dd>
+            </div>
+    ))}
+    {Object.entries(knowledge).map(([label, value]) =>
+            <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+            </div>)}
+</dl>
+<style>
+    .skill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+
+    .skill-list li {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    img {
+        flex: none;
+    }
+</style>

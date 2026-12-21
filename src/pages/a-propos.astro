@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {about} from '../data/portfolio';
+---
+<Layout title="À propos" description={about.intro}>
+    <article class="page reading">
+        <h1>À propos</h1>
+        <p class="lead">{about.intro}</p>
+        {about.sections.map(({title, paragraphs}) => (
+                <Fragment>
+                    <h2>{title}</h2>
+                    {paragraphs.map(paragraph => <p>{paragraph}</p>)}
+                </Fragment>
+        ))}
+    </article>
+</Layout>
