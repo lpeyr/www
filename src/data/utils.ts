@@ -16,3 +16,10 @@ export function getCurrentYear(): number {
 export function getCopyrightNotice(name: string): string {
     return `© ${getCurrentYear()} ${name}`;
 }
+
+/** Préfixe un chemin du site avec la base Astro (utile sur GitHub Pages). */
+export function withBase(path: string): string {
+    const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+    const suffix = path.replace(/^\/+/, '');
+    return suffix ? `${base}/${suffix}` : `${base}/`;
+}

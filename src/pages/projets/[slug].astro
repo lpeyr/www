@@ -2,6 +2,7 @@
 import ProjectGallery from '../../components/ProjectGallery.astro';
 import Layout from '../../layouts/Layout.astro';
 import {projects} from '../../data/projects';
+import {withBase} from '../../data/utils';
 export function getStaticPaths() {
     return projects.map(project => ({params: {slug: project.slug}, props: {project}}));
 }
@@ -9,7 +10,7 @@ const {project} = Astro.props;
 ---
 <Layout title={project.title} description={project.summary}>
     <article class="page reading">
-        <a class="text-link back" href="/projets"><span aria-hidden="true">←</span> Tous les projets</a>
+        <a class="text-link back" href={withBase('/projets')}><span aria-hidden="true">←</span> Tous les projets</a>
         <p class="category">{project.category}</p>
         <h1>{project.title}</h1>
         <p class="lead">{project.summary}</p>
