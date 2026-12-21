@@ -43,6 +43,12 @@ Autres commandes :
 | `npm run preview` | Prévisualise le build localement. |
 | `npm run astro -- --help` | Affiche l’aide de la CLI Astro. |
 
+## Déploiement GitHub Pages
+
+Le workflow `.github/workflows/deploy.yml` construit et déploie automatiquement le site à chaque push sur `main`. Le site est publié à l’adresse `https://lpeyr.github.io/www/`. Le déploiement peut aussi être lancé manuellement depuis l’onglet **Actions** du dépôt.
+
+Dans les paramètres GitHub du dépôt, sélectionner **Settings → Pages → Build and deployment → GitHub Actions** comme source de publication. La configuration Astro applique `/www` uniquement pendant le build GitHub Actions ; le serveur local continue de servir le site à la racine.
+
 ## Ajouter des images à une fiche projet
 
 1. Place les fichiers PNG, JPEG ou WebP dans `src/assets/`, idéalement dans un sous-dossier portant le slug du projet (par exemple `src/assets/adhesion/`).

@@ -1,5 +1,6 @@
 ---
 import type {Project} from '../data/projects';
+import {withBase} from '../data/utils';
 interface Props {
     items: Project[];
     compact?: boolean;
@@ -14,7 +15,7 @@ const {items, compact = false, heading: Heading = 'h2'} = Astro.props;
                     <div>
                         <span class="category">{project.category}</span>
                         <Heading><a
-                                href={`/projets/${project.slug}`}>{compact && project.shortTitle ? project.shortTitle : project.title}</a>
+                                href={withBase(`/projets/${project.slug}`)}>{compact && project.shortTitle ? project.shortTitle : project.title}</a>
                         </Heading>
                     </div>
                     <div>
