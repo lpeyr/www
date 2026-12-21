@@ -1,10 +1,14 @@
+import { getCopyrightNotice } from './utils';
+
 export const identity = {
     name: 'Léo Peyronnet',
     initials: 'LP',
     subtitle: 'Étudiant ingénieur en informatique à l’INSA Lyon',
     intro: 'Développeur polyvalent, je conçois des applications web et Windows utiles à ceux qui s’en servent.',
     availability: 'À la recherche d’un stage de 2 à 3 mois à partir de juin 2027.',
-    copyright: '© 2026 Léo Peyronnet',
+    get copyright() {
+        return getCopyrightNotice(this.name);
+    },
 };
 
 export const navigation = [
