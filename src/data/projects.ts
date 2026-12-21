@@ -1,6 +1,20 @@
+import type {ImageMetadata} from 'astro';
 import {siaUrl} from './portfolio';
+import adhesionScreen1 from '../assets/adhesion/screen1.png';
+import adhesionScreen2 from '../assets/adhesion/screen2.png';
+import adhesionScreen3 from '../assets/adhesion/screen3.png';
+import adhesionScreen4 from '../assets/adhesion/screen4.png';
+import p2iScreen1 from '../assets/p2i/p2i.jpg';
+import p2iApp1 from '../assets/p2i/1.png';
+import p2iApp2 from '../assets/p2i/2.png';
 
 export const categories = ['Associatif', 'Académique', 'Open source'] as const;
+
+export interface ProjectImage {
+    src: ImageMetadata;
+    alt: string;
+    caption?: string;
+}
 
 export interface Project {
     slug: string;
@@ -10,6 +24,7 @@ export interface Project {
     featured?: boolean;
     summary: string;
     technologies?: string[];
+    images?: ProjectImage[];
     sections?: { title: string; content: string | string[] }[];
     links?: { label: string; href: string }[];
 }
@@ -48,6 +63,28 @@ export const projects: Project[] = [
         featured: true,
         summary: 'L’adhésion à la Vie Associative et l’inscription au Week-End d’Intégration, entièrement en ligne.',
         technologies: ['Next.js', 'Angular', 'Django REST Framework', 'Keycloak', 'Up2Pay'],
+        images: [
+            {
+                src: adhesionScreen1,
+                alt: 'Espace personnel mobile du site Adhésion, avec les informations de compte et l’accès à l’adhésion.',
+                caption: 'Espace personnel et avantages de la Vie Associative.'
+            },
+            {
+                src: adhesionScreen2,
+                alt: 'Page mobile présentant la carte VAdhésion et l’offre d’adhésion à la Vie Associative.',
+                caption: 'Choix de l’adhésion à la Vie Associative.'
+            },
+            {
+                src: adhesionScreen3,
+                alt: 'Présentation de l’interface Adhésion sur trois écrans de téléphone.',
+                caption: 'Vue d’ensemble de l’expérience mobile.'
+            },
+            {
+                src: adhesionScreen4,
+                alt: 'Page d’accueil mobile du site Adhésion présentant la Vie Associative de l’INSA Lyon.',
+                caption: 'Page d’accueil du site Adhésion.'
+            },
+        ],
         links: [
             {label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/Adhesion/'},
             {label: 'adhesion.asso-insa-lyon.fr', href: 'https://adhesion.asso-insa-lyon.fr'},
@@ -57,7 +94,7 @@ export const projects: Project[] = [
             {title: 'Contexte', content: 'Plus de 3 000 adhérents et 400 primo-entrants concernés.'},
             {
                 title: 'Réalisations', content: [
-                    'Architecture multi-dépôts : site public Next.js, administration Angular, API Django REST.',
+                    'Reprise d\'une architecture multi-dépôts : site public Next.js, administration Angular, API Django REST.',
                     'Authentification Keycloak et paiement en ligne via Up2Pay (Crédit Agricole).',
                     'File d’attente et gestion des désistements.',
                     'Application PWA de vérification des adhésions en temps réel.',
@@ -73,6 +110,26 @@ export const projects: Project[] = [
         featured: true,
         summary: 'Une solution de suivi de la marche : semelles instrumentées, base de données et application web.',
         technologies: ['Next.js', 'MariaDB', 'Docker Compose', 'Arduino', 'LoRa'],
+        images: [
+            {
+                src: p2iScreen1,
+                alt: 'Présentation du boitier électronique.',
+                caption: 'Boîtier électronique contenant les capteurs et la carte LoRa.'
+            },
+            {
+                src: p2iApp1,
+                alt: 'Capture d’écran de l’application web affichant les résultats de l’analyse.',
+                caption: 'Visualisation 3D de la marche.'
+            },
+            {
+                src: p2iApp2,
+                alt: 'Capture d’écran de l’application web affichant les données de marche.',
+                caption: 'Application web pour visualiser les données de marche.'
+            },
+        ],
+        links: [
+            {label: 'GitHub', href: 'https://github.com/lpeyr/p2i/'},
+        ],
         sections: [
             {
                 title: 'Contexte',
