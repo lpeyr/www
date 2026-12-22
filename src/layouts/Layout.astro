@@ -23,7 +23,7 @@ const path = Astro.url.pathname.replace(basePath, '').replace(/\/$/, '') || '/';
 <a href="#contenu" class="skip">Aller au contenu</a>
 <header class="site-header">
     <div class="wrap header-inner">
-        <a class="brand" href={withBase('/')}><span class="monogram" aria-hidden="true">{identity.initials}</span>{identity.name}
+        <a class="brand" href={withBase('/')}>{identity.name}
         </a>
         <nav aria-label="Navigation principale">{navigation.map(({label, href}) => (
                 <a href={withBase(href)}

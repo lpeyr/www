@@ -13,7 +13,7 @@ const service = 'BdE INSA Lyon, Service Informatique Associatif';
 export const experience: JourneyEntry[] = [
     {
         title: 'Responsable IT', place: service, url: siaUrl, period: 'Mars 2026 – présent',
-        details: ['Je gère une équipe d’une quinzaine de personnes.', 'J’administre l’infrastructure Docker / Portainer des services associatifs.', 'Je pilote des projets techniques pour le BdE et la Vie Associative.', 'Je gère le parc informatique de la Maison des Étudiants.'],
+        details: ['Gestion d’une équipe d’une quinzaine de personnes.', 'Administration d’une infrastructure Docker / Portainer hébergeant des services associatifs.', 'Pilotage de projets techniques pour le BdE et la Vie Associative.', 'Gestion du parc informatique de la Maison des Étudiants.'],
     },
     {
         title: 'Stage ouvrier',
@@ -34,7 +34,7 @@ export const experience: JourneyEntry[] = [
 export const education: JourneyEntry[] = [
     {
         title: 'Département Informatique / Computer Science', place: 'INSA Lyon, Villeurbanne', period: '2026 – 2029',
-        details: ['Je suis actuellement en 3e année. Mon diplôme d’ingénieur en informatique est prévu en 2029.'],
+        details: ['Actuellement en 3e année (Bac+3).', 'Diplôme d’ingénieur en informatique prévu en 2029.'],
     },
     {
         title: 'Formation Initiale aux Métiers d’Ingénieur (FIMI)',
@@ -42,8 +42,8 @@ export const education: JourneyEntry[] = [
         details: ['Niveau : top 10 % de la promotion.', 'Prix du Meilleur Rapport de Stage de l’été 2025 : parmi les 9 meilleurs sur 613.'],
     },
     {
-        title: 'Baccalauréat général, mention Très bien avec félicitations du jury.',
+        title: 'Baccalauréat Général, mention Très bien avec Félicitations du Jury',
         place: 'Lycée Frédéric Faÿs, Villeurbanne', period: '2022 – 2024',
-        details: ['Spécialités Mathématiques et Physique-chimie, option Mathématiques Expertes.', 'Spécialité NSI en première.'],
+        details: ['Spécialités Mathématiques et Physique-chimie, option Mathématiques Expertes.', 'Spécialité NSI en première.', 'Lauréat Bourse au Mérite de la Région Auvergne-Rhône-Alpes.'],
     },
 ];

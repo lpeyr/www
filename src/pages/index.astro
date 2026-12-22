@@ -23,7 +23,7 @@ const hasCV = existsSync('public/cv.pdf');
                 {hasCV && <a class="button" href={withBase('/cv.pdf')} download>Télécharger mon CV</a>}
             </div>
         </div>
-        <img class="computer" src={withBase('/ordinateur.png')} width="664" height="536" alt=""/>
+        <img class="avatar" src={withBase('/pp.png')} width="664" height="536" alt="Avatar de Léo Peyronnet"/>
     </section>
     <JourneySection title="Formation" entries={education}/>
     <JourneySection title="Expérience" entries={experience}/>

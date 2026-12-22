@@ -7,6 +7,8 @@ import adhesionScreen4 from '../assets/adhesion/screen4.png';
 import p2iScreen1 from '../assets/p2i/p2i.jpg';
 import p2iApp1 from '../assets/p2i/1.png';
 import p2iApp2 from '../assets/p2i/2.png';
+import it9 from '../assets/opensource/it9.png';
+import cp from '../assets/opensource/cp.png';
 
 export const categories = ['Associatif', 'Académique', 'Open source'] as const;
 
@@ -42,9 +44,12 @@ export const projects: Project[] = [
         sections: [
             {
                 title: 'Contexte',
-                content: 'Centraliser les ventes à l’échelle nationale et simplifier la gestion pour les équipes INSA Shop.'
+                content: 'Centraliser les ventes à l’échelle nationale et simplifier la gestion pour les équipes INSA Shop afin de remplacer une solution existante (PrestaShop) devenue trop onéreuse.'
             },
-            {title: 'Mon rôle', content: 'Coordination technique et conception de l’architecture.'},
+            {
+                title: 'Mon rôle',
+                content: ['Coordination technique et conception de l’architecture.', 'Développement de l’API et des services conteneurisés.', 'Accompagnement des équipes INSA Shop pour la mise en place de leurs boutiques et la formation à l’utilisation de la plateforme.', 'Formation interne au SIA pour la maintenance et l’évolution de la plateforme.']
+            },
             {
                 title: 'Réalisations', content: [
                     'Système de paiement fédérant les comptes HelloAsso Checkout des 7 établissements, pour réduire les frais de transaction.',
@@ -91,7 +96,10 @@ export const projects: Project[] = [
             {label: 'Site du SIA', href: siaUrl},
         ],
         sections: [
-            {title: 'Contexte', content: 'Plus de 3 000 adhérents et 400 primo-entrants concernés.'},
+            {
+                title: 'Contexte',
+                content: 'Plus de 3 000 adhérents et 400 primo-entrants concernés. Le site Adhésion permet de gérer l’adhésion à la Vie Associative et l’inscription au Week-End d’Intégration (WEI) en ligne.'
+            },
             {
                 title: 'Réalisations', content: [
                     'Reprise d\'une architecture multi-dépôts : site public Next.js, administration Angular, API Django REST.',
@@ -129,6 +137,7 @@ export const projects: Project[] = [
         ],
         links: [
             {label: 'GitHub', href: 'https://github.com/lpeyr/p2i/'},
+            {label: 'Rapport du projet', href: 'https://github.com/lpeyr/p2i/raw/refs/heads/main/presentation.pptx'}
         ],
         sections: [
             {
@@ -141,7 +150,7 @@ export const projects: Project[] = [
             },
             {
                 title: 'Composants',
-                content: 'Application web Next.js, base MariaDB, programmes Arduino (capteurs, IMU, GPS, LoRa), scripts d’installation.'
+                content: ['Application web Next.js, base MariaDB.', 'Programmes Arduino (capteurs, IMU, GPS, LoRa).', 'Scripts d’installation.', 'Boîtier électronique avec capteurs et carte LoRa.', 'Machine Learning pour l’analyse des données de marche.']
             },
             {title: 'Licence', content: 'MIT'},
         ],
@@ -153,11 +162,11 @@ export const projects: Project[] = [
         category: 'Académique',
         featured: true,
         summary: 'Une application Tkinter pour gérer les repas et les régimes alimentaires, avec génération de menus et calcul des apports nutritionnels.',
-        technologies: ['Tkinter', 'Python', 'JSON'],
+        technologies: ['Tkinter', 'Python', 'Sérialisation JSON'],
         sections: [
             {
                 title: 'Contexte',
-                content: 'Projet de 2e année du département FIMI de l’INSA Lyon, dans le cadre du module Informatique Sociétés Numériques (ISN).'
+                content: 'Projet de 2e année du département FIMI de l’INSA Lyon, dans le cadre du module Informatique Sociétés Numériques (ISN). Mise en application des connaissances en programmation Python et Tkinter, ainsi que des notions de programmation orientée objet.'
             },
             {
                 title: 'Objectifs',
@@ -165,13 +174,25 @@ export const projects: Project[] = [
             },
             {
                 title: 'Composants',
-                content: 'Application Tkinter, base de données JSON.'
+                content: 'Application Tkinter, base de données sous fichier JSON, développement d\'un système de sérialisation.'
             },
         ],
     },
     {
         slug: 'perso', title: 'Mes premières applications Windows', category: 'Open source',
         summary: 'C’est avec elles que j’ai commencé à programmer. Je les ai développées principalement en VB.NET avec Windows Forms et en C# avec WPF.',
+        images: [
+            {
+                src: it9,
+                alt: 'Capture d’écran de l’application InternetTest.',
+                caption: 'InternetTest : Suite d’outils de test internet / web (800+ stars)'
+            },
+            {
+                src: cp,
+                alt: 'Capture d’écran de l’application ColorPicker.',
+                caption: 'ColorPicker : Logiciel de manipulation de couleurs'
+            },
+        ],
         sections: [
             {
                 title: 'Réalisations',
