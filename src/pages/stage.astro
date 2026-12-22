@@ -1,14 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {withBase} from '../data/utils';
+import { withBase } from '../data/utils';
 ---
+
 <Layout
     title="Ma recherche de stage"
     description="Ma recherche de stage de 3e année au département Informatique de l’INSA Lyon."
 >
     <article class="page reading">
         <h1>Ma recherche de stage</h1>
-        <p class="lead">Actuellement en 3e année au département Informatique (IF) de l'INSA Lyon, je suis à la recherche d'un stage qui s'inscrit dans ma formation 3IF et qui me permettra de confronter ce que j'apprends aux besoins concrets d'une entreprise.</p>
+        <p class="lead">
+            Actuellement en 3e année au département Informatique (IF) de l'INSA Lyon, je suis à la recherche d'un stage
+            qui s'inscrit dans ma formation 3IF et qui me permettra de confronter ce que j'apprends aux besoins concrets
+            d'une entreprise.
+        </p>
 
         <h2>En bref</h2>
         <ul>
@@ -18,18 +23,44 @@ import {withBase} from '../data/utils';
         </ul>
 
         <h2>Ce que je cherche</h2>
-        <p>Si le développement web et logiciel m'intéresse particulièrement, ce stage ne se limite pas à ces domaines et laisse une grande liberté dans le choix des sujets. Je suis donc également ouvert aux missions en intelligence artificielle, en cybersécurité, en cloud computing ou en infrastructure, qui seraient pour moi l'occasion d'explorer de nouvelles facettes de l'informatique.</p>
+        <p>
+            Si le développement web et logiciel m'intéresse particulièrement, ce stage ne se limite pas à ces domaines
+            et laisse une grande liberté dans le choix des sujets. Je suis donc également ouvert aux missions en
+            intelligence artificielle, en cybersécurité, en cloud computing ou en infrastructure, qui seraient pour moi
+            l'occasion d'explorer de nouvelles facettes de l'informatique.
+        </p>
 
         <h2>Ce que je souhaite en retirer</h2>
-        <p>Je souhaite avant tout mettre en pratique, dans un contexte professionnel, les compétences scientifiques, techniques et méthodologiques acquises au cours de mon année, tout en continuant à progresser et à en développer de nouvelles au contact de l'équipe qui m'accueillera. Ce stage sera aussi l'occasion de mieux connaître les métiers de l'informatique et le monde de l'entreprise, afin de préciser mon projet professionnel.</p>
+        <p>
+            Je souhaite avant tout mettre en pratique, dans un contexte professionnel, les compétences scientifiques,
+            techniques et méthodologiques acquises au cours de mon année, tout en continuant à progresser et à en
+            développer de nouvelles au contact de l'équipe qui m'accueillera. Ce stage sera aussi l'occasion de mieux
+            connaître les métiers de l'informatique et le monde de l'entreprise, afin de préciser mon projet
+            professionnel.
+        </p>
 
         <h2>Ce que j'apporte</h2>
-        <p>Au sein du Service Informatique Associatif, j'ai développé et maintenu des applications avec Next.js, React, Angular et Django, et j'administre aujourd'hui l'infrastructure Docker et Portainer qui héberge les services associatifs. J'y encadre également une équipe d'une quinzaine de personnes, ce qui m'a appris à organiser le travail, à transmettre mes connaissances et à mener des projets utilisés par de nombreux étudiants.</p>
-        <p>J'ai aussi une expérience du développement d'applications Windows avec .NET, puisque mes premiers projets personnels étaient des logiciels réalisés principalement en VB.NET avec Windows Forms, puis en C# avec WPF, ce qui m'a permis de me familiariser avec la conception d'interfaces et la programmation orientée objet. Ma formation au département Informatique complète cette pratique avec l'apprentissage du C et du C++, qui me donne une compréhension plus fine du fonctionnement des programmes, au plus près de la machine.</p>
+        <p>
+            Au sein du Service Informatique Associatif, j'ai développé et maintenu des applications avec Next.js, React,
+            Angular et Django, et j'administre aujourd'hui l'infrastructure Docker et Portainer qui héberge les services
+            associatifs. J'y encadre également une équipe d'une quinzaine de personnes, ce qui m'a appris à organiser le
+            travail, à transmettre mes connaissances et à mener des projets utilisés par de nombreux étudiants.
+        </p>
+        <p>
+            J'ai aussi une expérience du développement d'applications Windows avec .NET, puisque mes premiers projets
+            personnels étaient des logiciels réalisés principalement en VB.NET avec Windows Forms, puis en C# avec WPF,
+            ce qui m'a permis de me familiariser avec la conception d'interfaces et la programmation orientée objet. Ma
+            formation au département Informatique complète cette pratique avec l'apprentissage du C et du C++, qui me
+            donne une compréhension plus fine du fonctionnement des programmes, au plus près de la machine.
+        </p>
 
         <div class="actions">
-            <a class="button primary" href="mailto:leo.peyronnet@insa-lyon.fr">Me contacter</a>
-            <a class="button" href={withBase('/cv.pdf')} download>Télécharger mon CV</a>
+            <a class="button primary" href="mailto:leo.peyronnet@insa-lyon.fr">
+                Me contacter
+            </a>
+            <a class="button" href={withBase('/cv.pdf')} download>
+                Télécharger mon CV
+            </a>
         </div>
     </article>
 </Layout>

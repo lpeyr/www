@@ -12,10 +12,10 @@ export const identity = {
 };
 
 export const navigation = [
-    {label: 'Accueil', href: '/'},
-    {label: 'Projets', href: '/projets'},
-    {label: 'À propos', href: '/a-propos'},
-    {label: 'Contact', href: '/contact'},
+    { label: 'Accueil', href: '/' },
+    { label: 'Projets', href: '/projets' },
+    { label: 'À propos', href: '/a-propos' },
+    { label: 'Contact', href: '/contact' },
 ];
 
 export const siaUrl = 'https://sia.asso-insa-lyon.fr';
@@ -23,10 +23,10 @@ export const siaUrl = 'https://sia.asso-insa-lyon.fr';
 export const contactIntro = 'Vous proposez un stage à partir de juin 2027 ou voulez parler d’un projet ? Écrivez-moi.';
 const email = 'leo.peyronnet@insa-lyon.fr';
 export const contacts = [
-    {label: 'E-mail', value: email, href: `mailto:${email}`},
-    {label: 'LinkedIn', value: 'linkedin.com/in/lpeyr', href: 'https://www.linkedin.com/in/lpeyr'},
-    {label: 'GitHub', value: 'github.com/lpeyr', href: 'https://github.com/lpeyr'},
-    {label: 'GitLab', value: 'gitlab.com/lpeyr', href: 'https://gitlab.com/lpeyr'},
+    { label: 'E-mail', value: email, href: `mailto:${email}` },
+    { label: 'LinkedIn', value: 'linkedin.com/in/lpeyr', href: 'https://www.linkedin.com/in/lpeyr' },
+    { label: 'GitHub', value: 'github.com/lpeyr', href: 'https://github.com/lpeyr' },
+    { label: 'GitLab', value: 'gitlab.com/lpeyr', href: 'https://gitlab.com/lpeyr' },
 ];
 
 export const about = {
@@ -55,7 +55,9 @@ export const about = {
         },
         {
             title: 'Ce que je recherche',
-            paragraphs: ['Un stage de 2 à 3 mois à partir de juin 2027, en développement, infrastructure ou intelligence artificielle.'],
+            paragraphs: [
+                'Un stage de 2 à 3 mois à partir de juin 2027, en développement, infrastructure ou intelligence artificielle.',
+            ],
         },
     ],
 };

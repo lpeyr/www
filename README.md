@@ -37,11 +37,13 @@ astro dev stop
 
 Autres commandes :
 
-| Commande | Action |
-| --- | --- |
-| `npm run build` | Génère le site de production dans `dist/`. |
-| `npm run preview` | Prévisualise le build localement. |
-| `npm run astro -- --help` | Affiche l’aide de la CLI Astro. |
+| Commande                  | Action                                             |
+| ------------------------- | -------------------------------------------------- |
+| `npm run build`           | Génère le site de production dans `dist/`.         |
+| `npm run preview`         | Prévisualise le build localement.                  |
+| `npm run astro -- --help` | Affiche l’aide de la CLI Astro.                    |
+| `npm run format`          | Formate les fichiers du projet avec Prettier.      |
+| `npm run format:check`    | Vérifie leur formatage sans modifier les fichiers. |
 
 ## Déploiement GitHub Pages
 
@@ -55,15 +57,15 @@ Dans les paramètres GitHub du dépôt, sélectionner **Settings → Pages → B
 2. Importe chaque image dans `src/data/projects.ts`.
 3. Ajoute une propriété `images` au projet avec un texte alternatif descriptif et, si utile, une légende :
 
-   ```ts
-   images: [
-       {
-           src: capture,
-           alt: 'Description du contenu visible sur la capture',
-           caption: 'Contexte de la capture',
-       },
-   ],
-   ```
+    ```ts
+    images: [
+        {
+            src: capture,
+            alt: 'Description du contenu visible sur la capture',
+            caption: 'Contexte de la capture',
+        },
+    ],
+    ```
 
 Les images apparaissent dans l’ordre du tableau, après le résumé du projet. Un clic ouvre l’image originale. Le texte alternatif est utilisé par les lecteurs d’écran ; la légende est facultative. Sans propriété `images` (ou avec un tableau vide), la galerie est masquée.
 

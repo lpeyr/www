@@ -1,35 +1,53 @@
 ---
 import ProjectGallery from '../../components/ProjectGallery.astro';
 import Layout from '../../layouts/Layout.astro';
-import {projects} from '../../data/projects';
-import {withBase} from '../../data/utils';
+import { projects } from '../../data/projects';
+import { withBase } from '../../data/utils';
 export function getStaticPaths() {
-    return projects.map(project => ({params: {slug: project.slug}, props: {project}}));
+    return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
 }
-const {project} = Astro.props;
+const { project } = Astro.props;
 ---
+
 <Layout title={project.title} description={project.summary}>
     <article class="page reading">
-        <a class="text-link back" href={withBase('/projets')}><span aria-hidden="true">←</span> Tous les projets</a>
-        <p class="category" data-category={project.category}>{project.category}</p>
+        <a class="text-link back" href={withBase('/projets')}>
+            <span aria-hidden="true">←</span> Tous les projets
+        </a>
+        <p class="category" data-category={project.category}>
+            {project.category}
+        </p>
         <h1>{project.title}</h1>
         <p class="lead">{project.summary}</p>
         <ProjectGallery images={project.images ?? []} />
-        {project.sections?.map(({title, content}) => (
-                <section class="detail"><h2>{title}</h2>
-                    {Array.isArray(content) ?
-                            <ul>{content.map(line =>
-                                    <li>{line}</li>)}</ul> : <p>{content}</p>}
-                </section>
+        {project.sections?.map(({ title, content }) => (
+            <section class="detail">
+                <h2>{title}</h2>
+                {Array.isArray(content) ? (
+                    <ul>
+                        {content.map((line) => (
+                            <li>{line}</li>
+                        ))}
+                    </ul>
+                ) : (
+                    <p>{content}</p>
+                )}
+            </section>
         ))}
-        {project.technologies &&
-                <section class="detail"><h2>Technologies</h2>
-                    <p>{project.technologies.join(' · ')}</p></section>}
-        {project.links &&
-                <div class="project-links">
-                    {project.links.map(({label, href}, index) => <a class:list={['button', {primary: index === 0}]}
-                                                                    href={href}>{label} <span
-                            aria-hidden="true">↗</span></a>)}
-                </div>}
+        {project.technologies && (
+            <section class="detail">
+                <h2>Technologies</h2>
+                <p>{project.technologies.join(' · ')}</p>
+            </section>
+        )}
+        {project.links && (
+            <div class="project-links">
+                {project.links.map(({ label, href }, index) => (
+                    <a class:list={['button', { primary: index === 0 }]} href={href}>
+                        {label} <span aria-hidden="true">↗</span>
+                    </a>
+                ))}
+            </div>
+        )}
     </article>
 </Layout>

@@ -1,30 +1,40 @@
 ---
-import type {Project} from '../data/projects';
-import {withBase} from '../data/utils';
+import type { Project } from '../data/projects';
+import { withBase } from '../data/utils';
 interface Props {
     items: Project[];
     compact?: boolean;
-    heading?: 'h2' | 'h3'
+    heading?: 'h2' | 'h3';
 }
-const {items, compact = false, heading: Heading = 'h2'} = Astro.props;
+const { items, compact = false, heading: Heading = 'h2' } = Astro.props;
 ---
+
 <ul class="project-list">
-    {items.map(project => (
-            <li data-category={project.category}>
-                <article class="project-row">
-                    <div>
-                        <span class="category" data-category={project.category}>{project.category}</span>
-                        <Heading><a
-                                href={withBase(`/projets/${project.slug}`)}>{compact && project.shortTitle ? project.shortTitle : project.title}</a>
-                        </Heading>
-                    </div>
-                    <div>
-                        <p>{project.summary}</p>
-                        {project.technologies &&
-                                <p class="technologies">{(compact ? project.technologies.slice(0, 4) : project.technologies).join(' · ')}</p>}
-                    </div>
-                    <span aria-hidden="true" class="row-arrow">↗</span>
-                </article>
-            </li>
+    {items.map((project) => (
+        <li data-category={project.category}>
+            <article class="project-row">
+                <div>
+                    <span class="category" data-category={project.category}>
+                        {project.category}
+                    </span>
+                    <Heading>
+                        <a href={withBase(`/projets/${project.slug}`)}>
+                            {compact && project.shortTitle ? project.shortTitle : project.title}
+                        </a>
+                    </Heading>
+                </div>
+                <div>
+                    <p>{project.summary}</p>
+                    {project.technologies && (
+                        <p class="technologies">
+                            {(compact ? project.technologies.slice(0, 4) : project.technologies).join(' · ')}
+                        </p>
+                    )}
+                </div>
+                <span aria-hidden="true" class="row-arrow">
+                    ↗
+                </span>
+            </article>
+        </li>
     ))}
 </ul>

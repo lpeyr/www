@@ -1,17 +1,21 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import ProjectList from '../../components/ProjectList.astro';
-import {projects, categories} from '../../data/projects';
+import { projects, categories } from '../../data/projects';
 ---
+
 <Layout title="Mes projets">
     <div class="page">
         <h1>Mes projets</h1>
         <div class="filters" role="group" aria-label="Filtrer par catégorie" hidden>
-            {['Tous', ...categories].map((name, index) =>
-                    <button type="button" data-filter={name} aria-pressed={index === 0}>{name}</button>)}
+            {['Tous', ...categories].map((name, index) => (
+                <button type="button" data-filter={name} aria-pressed={index === 0}>
+                    {name}
+                </button>
+            ))}
         </div>
         <p id="resultats" class="sr-only" aria-live="polite"></p>
-        <ProjectList items={projects}/>
+        <ProjectList items={projects} />
     </div>
 </Layout>
 <script>
@@ -27,7 +31,8 @@ import {projects, categories} from '../../data/projects';
                 item.hidden = button.dataset.filter !== 'Tous' && item.dataset.category !== button.dataset.filter;
                 if (!item.hidden) count++;
             }
-            document.getElementById('resultats')!.textContent = count === 1 ? '1 projet affiché.' : `${count} projets affichés.`;
+            document.getElementById('resultats')!.textContent =
+                count === 1 ? '1 projet affiché.' : `${count} projets affichés.`;
         });
     }
 </script>
