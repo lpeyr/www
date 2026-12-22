@@ -428,12 +428,12 @@ nav {
     margin-bottom: 10px;
 }
 
-.detail ul, .milestone ul {
+.detail ul, .milestone ul, .reading > ul {
     margin: 0;
     padding-left: 1.2em;
 }
 
-.detail li + li, .milestone li + li {
+.detail li + li, .milestone li + li, .reading > ul li + li {
     margin-top: 5px;
 }
 
@@ -475,7 +475,7 @@ nav {
     margin: 6px 0 12px;
 }
 
-.milestone ul, .detail p, .detail li {
+.milestone ul, .detail p, .detail li, .reading > ul {
     color: var(--muted);
 }
 

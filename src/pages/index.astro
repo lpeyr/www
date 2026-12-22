@@ -13,7 +13,7 @@ const hasCV = existsSync('public/cv.pdf');
 <Layout title={identity.name}>
     <section class="hero">
         <div>
-            <p class="availability">{identity.availability}</p>
+            <a class="availability" href={withBase('/stage')}>{identity.availability}</a>
             <h1>{identity.name}</h1>
             <p class="subtitle">{identity.subtitle}</p>
             <p class="intro">{identity.intro}</p>
