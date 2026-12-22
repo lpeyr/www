@@ -24,6 +24,9 @@ const socialImageUrl = new URL(withBase('/social.png'), Astro.site).href;
         <meta name="description" content={description} />
         <link rel="canonical" href={canonicalUrl} />
         <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet" />
         <title>{pageTitle}</title>
 
         <meta property="og:type" content="website" />
