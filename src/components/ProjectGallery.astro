@@ -12,8 +12,8 @@ const { images } = Astro.props;
         <h2>Images du projet</h2>
         <div class="gallery-track" aria-label="Captures du projet, faites défiler horizontalement">
             {images.map(({ src, alt, caption }) => (
-                <figure>
-                    <a href={src.src}>
+                <figure style={`--preview-width: ${360 * src.width / src.height}px`}>
+                    <a class="preview" href={src.src}>
                         <Image src={src} alt={alt} layout="constrained" loading="lazy" />
                         <span class="sr-only"> (ouvrir l’image en taille originale)</span>
                     </a>
@@ -33,20 +33,32 @@ const { images } = Astro.props;
         scrollbar-width: thin;
         scrollbar-color: var(--muted) var(--surface);
     }
-    figure { flex: 0 0 min(78vw, 320px); margin: 0; scroll-snap-align: start; }
-    figure a { display: block; cursor: zoom-in; }
+    figure {
+        flex: 0 0 var(--preview-width);
+        width: var(--preview-width);
+        margin: 0;
+        scroll-snap-align: start;
+    }
+    .preview {
+        display: block;
+        width: 100%;
+        height: 360px;
+        cursor: zoom-in;
+    }
     figure img {
         display: block;
         width: 100%;
-        height: 420px;
+        height: 100%;
         object-fit: contain;
         background: var(--surface);
         border: 1px solid var(--line);
         border-radius: 5px;
     }
-    figcaption { margin-top: .5rem; color: var(--muted); font-size: .9rem; }
-    @media (max-width: 480px) {
-        figure { flex-basis: min(82vw, 290px); }
-        figure img { height: 360px; }
+    figcaption {
+        width: 100%;
+        margin-top: .5rem;
+        color: var(--muted);
+        font-size: .9rem;
+        overflow-wrap: anywhere;
     }
 </style>

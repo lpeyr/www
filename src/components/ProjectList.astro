@@ -13,7 +13,7 @@ const {items, compact = false, heading: Heading = 'h2'} = Astro.props;
             <li data-category={project.category}>
                 <article class="project-row">
                     <div>
-                        <span class="category">{project.category}</span>
+                        <span class="category" data-category={project.category}>{project.category}</span>
                         <Heading><a
                                 href={withBase(`/projets/${project.slug}`)}>{compact && project.shortTitle ? project.shortTitle : project.title}</a>
                         </Heading>
