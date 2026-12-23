@@ -27,8 +27,12 @@ const { images } = Astro.props;
 <style>
     .gallery-track {
         display: flex;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
         gap: 1rem;
         overflow-x: auto;
+        overscroll-behavior-x: contain;
         padding: 1rem 0 0.75rem;
         scroll-snap-type: x mandatory;
         scrollbar-width: thin;

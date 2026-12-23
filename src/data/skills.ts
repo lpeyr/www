@@ -29,6 +29,7 @@ export const skillGroups: Record<string, Skill[]> = {
     ],
     Données: [
         { name: 'PostgreSQL', icon: 'postgresql.svg' },
+        { name: 'Oracle', icon: 'oracle.svg' },
         { name: 'Kysely' },
         { name: 'Redis', icon: 'redis.svg' },
         { name: 'Supabase', icon: 'supabase.svg' },

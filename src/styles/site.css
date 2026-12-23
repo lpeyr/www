@@ -17,7 +17,6 @@
     color: var(--ink);
     background: var(--bg);
 }
-
 @media (prefers-color-scheme: dark) {
     :root {
         --bg: #0f172a;
@@ -39,12 +38,17 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-x: clip;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 main {
@@ -497,6 +501,12 @@ nav {
     padding-block: 23px;
 }
 
+.detail.gallery {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
 .detail h2 {
     font-size: 1.4rem;
     margin-bottom: 10px;
@@ -562,6 +572,19 @@ nav {
 
 .info-list {
     border-top: 1px solid var(--line);
+}
+
+.contact-extra {
+    margin-top: 2.5rem;
+}
+
+.contact-extra h2 {
+    margin-bottom: 0.75rem;
+}
+
+.contact-extra > p {
+    margin-bottom: 1.25rem;
+    color: var(--muted);
 }
 
 .info-list div {
