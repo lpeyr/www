@@ -1,5 +1,5 @@
-import type { ImageMetadata } from 'astro';
-import { siaUrl } from './portfolio';
+import type {ImageMetadata} from 'astro';
+import {siaUrl} from './portfolio';
 import adhesionScreen1 from '../assets/adhesion/screen1.png';
 import adhesionScreen2 from '../assets/adhesion/screen2.png';
 import adhesionScreen3 from '../assets/adhesion/screen3.png';
@@ -9,6 +9,10 @@ import p2iApp1 from '../assets/p2i/1.png';
 import p2iApp2 from '../assets/p2i/2.png';
 import it9 from '../assets/opensource/it9.png';
 import cp from '../assets/opensource/cp.png';
+import synapsy from '../assets/synapsy/banner2.png';
+import gavilya1 from '../assets/gavilya/3.png';
+import gavilya2 from '../assets/gavilya/screenshot3.png';
+import gavilya3 from '../assets/gavilya/screenshot10.png';
 
 export const categories = ['Associatif', 'Académique', 'Open source'] as const;
 
@@ -50,9 +54,9 @@ export const projects: Project[] = [
             'Portainer',
         ],
         links: [
-            { label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/insashop/' },
-            { label: 'insashop.fr', href: 'https://insashop.fr' },
-            { label: 'Site du SIA', href: siaUrl },
+            {label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/insashop/'},
+            {label: 'insashop.fr', href: 'https://insashop.fr'},
+            {label: 'Site du SIA', href: siaUrl},
         ],
         sections: [
             {
@@ -111,9 +115,9 @@ export const projects: Project[] = [
             },
         ],
         links: [
-            { label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/Adhesion/' },
-            { label: 'adhesion.asso-insa-lyon.fr', href: 'https://adhesion.asso-insa-lyon.fr' },
-            { label: 'Site du SIA', href: siaUrl },
+            {label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/Adhesion/'},
+            {label: 'adhesion.asso-insa-lyon.fr', href: 'https://adhesion.asso-insa-lyon.fr'},
+            {label: 'Site du SIA', href: siaUrl},
         ],
         sections: [
             {
@@ -158,8 +162,8 @@ export const projects: Project[] = [
             },
         ],
         links: [
-            { label: 'GitHub', href: 'https://github.com/lpeyr/p2i/' },
-            { label: 'Rapport du projet', href: 'https://github.com/lpeyr/p2i/raw/refs/heads/main/presentation.pptx' },
+            {label: 'GitHub', href: 'https://github.com/lpeyr/p2i/'},
+            {label: 'Rapport du projet', href: 'https://github.com/lpeyr/p2i/raw/refs/heads/main/presentation.pptx'},
         ],
         sections: [
             {
@@ -187,7 +191,7 @@ export const projects: Project[] = [
                     'Machine Learning pour l’analyse des données de marche.',
                 ],
             },
-            { title: 'Licence', content: 'MIT' },
+            {title: 'Licence', content: 'MIT'},
         ],
     },
     {
@@ -243,22 +247,29 @@ export const projects: Project[] = [
             {
                 title: 'Réalisations',
                 content: [
-                    'Gavilya : Lanceur unifié de jeux vidéos Windows (compatible Steam et Xbox)',
-                    'Passliss : Générateur de mots passe',
                     'ColorPicker : Logiciel de manipulation de couleurs',
                     "InternetTest : Suite d'outils de test internet / web (800+ stars)",
+                    'Passliss : Générateur de mots passe',
                     'PermaTop : Utilitaire pour garder les fenêtres au premier plan',
+                    'Qrix : Générateur de code barres et de QR codes',
                 ],
             },
         ],
         technologies: ['VB.NET', 'Windows Forms', 'C#', 'WPF', '.NET'],
-        links: [{ label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation' }],
+        links: [{label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation'}],
     },
     {
         slug: 'ai',
         title: 'Synapsy Write',
         category: 'Open source',
         summary: "Générateur de document propulsé par l'IA Générative.",
+        images: [
+            {
+                src: synapsy,
+                alt: "Capture d'écran de l'application Synapsy Write.",
+                caption: "Synapsy Write : Générateur de document propulsé par l'IA Générative",
+            },
+        ],
         sections: [
             {
                 title: 'Contexte',
@@ -272,6 +283,92 @@ export const projects: Project[] = [
             },
         ],
         technologies: ['Next.js', 'OpenAI API', 'Claude API', 'Mistral API'],
-        links: [{ label: 'Voir sur GitHub', href: 'https://github.com/synapsy-ai/write' }],
+        links: [{label: 'Voir sur GitHub', href: 'https://github.com/synapsy-ai/write'}],
     },
+    {
+        slug: 'gavilya',
+        title: 'Gavilya',
+        category: 'Open source',
+        summary: "Lanceur unifié de jeux vidéo pour Windows, qui réunit les jeux Steam, UWP et Win32.",
+        images: [
+            {
+                src: gavilya1,
+                alt: "Capture d'écran de l'application Gavilya.",
+                caption: "Page d'accueil de Gavilya",
+            },
+            {
+                src: gavilya2,
+                alt: "Capture d'écran de la page de jeu de Gavilya, avec la jaquette, la description et les informations du jeu.",
+                caption: "Page de jeu de Gavilya, avec la jaquette, la description et les informations du jeu.",
+            },
+            {
+                src: gavilya3,
+                alt: "Gavilya supporte les thèmes personnalisés.",
+                caption: "Gavilya supporte les thèmes personnalisés",
+            },
+        ],
+        sections: [
+            {
+                title: 'Contexte',
+                content:
+                    "Gavilya est un lanceur unifié de jeux vidéo pour Windows, conçu pour simplifier la gestion d'une bibliothèque dispersée entre plusieurs sources. Qu'ils viennent de Steam, de la plateforme UWP (Xbox/Microsoft Store) ou qu'il s'agisse d'applications Win32 classiques, les jeux sont réunis dans une interface unique, organisée et personnalisable. Période de développement actif : 2020-2025",
+            },
+            {
+                title: 'Fonctionnalités',
+                content: [
+                    "Intégration des jeux Steam, UWP et Win32, pour les ajouter et les lancer depuis un seul endroit, quelle que soit leur origine.",
+                    "Récupération des jaquettes, des dates de sortie et des descriptions grâce à la base de données RAWG.io.",
+                    "Profils multiples, qui permettent de passer d'une sélection de jeux à une autre sans réorganiser sa bibliothèque.",
+                    "Thèmes pour adapter l'apparence du lanceur à ses goûts.",
+                    "Étiquettes personnalisées, par exemple par genre ou style de jeu, pour s'y retrouver plus rapidement.",
+                    "Plusieurs vues : jeux récents, liste complète ou regroupement par étiquettes.",
+                    "Recherche par mot-clé ou nom partiel, pratique dans une grande bibliothèque.",
+                    "Statistiques de jeu, avec le temps passé sur chaque titre et la mise en avant des jeux les plus joués.",
+                ],
+            },
+            {
+                title: 'Architecture',
+                content:
+                    "L'application est développée en C# avec .NET 8 et WPF, en suivant le patron d'architecture MVVM (Model-View-ViewModel), qui sépare l'interface de la logique de l'application et facilite la maintenance du code.",
+            },
+        ],
+        technologies: ['C#', '.NET', 'WPF', 'MVVM', 'API REST de RAWG.io', 'PowerShell'],
+        links: [
+            {label: 'Voir le site de Gavilya', href: 'https://gavilya.leocorporation.dev'},
+            {label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation/Gavilya'},
+        ],
+    },
+    {
+        slug: 'portfolio',
+        title: 'Portfolio',
+        category: 'Open source',
+        summary: "Mon site personnel, développé avec l'aide d'un agent de code et hébergé sur GitHub Pages.",
+        sections: [
+            {
+                title: 'Contexte',
+                content:
+                    "J'ai réalisé ce portfolio pour présenter mon parcours, mes expériences et mes projets au même endroit, notamment dans le cadre de ma recherche de stage pour l'été 2027. Je voulais un site sobre et simple, où le contenu passe avant les effets visuels.",
+            },
+            {
+                title: 'Développement assisté par IA',
+                content:
+                    "Le code a été généré avec GPT 6.2 Astra, à l'aide de JetBrains Air, l'environnement agentique intégré à IntelliJ. J'ai ensuite relu le résultat et refactorisé certains points, afin de comprendre ce qui avait été produit et de l'ajuster à mes attentes.",
+            },
+            {
+                title: 'Choix de conception',
+                content: [
+                    "Un site statique, simple à héberger et rapide à charger.",
+                    "Une mise en page sobre, avec le bleu comme couleur d'accent.",
+                    "Un contenu séparé des composants, pour pouvoir ajouter un projet sans toucher à la mise en page.",
+                ],
+            },
+            {
+                title: "Ce que j'en retiens",
+                content:
+                    "Ce projet m'a permis d'acquérir une bonne expérience des outils de code agentiques intégrés à l'IDE. Il m'a aussi montré l'importance de formuler des consignes précises et de relire attentivement le code généré avant de l'adopter.",
+            },
+        ],
+        technologies: ['Astro', 'TypeScript', 'GitHub Pages', 'JetBrains Air', 'GPT 6.2 Astra'],
+        links: [{ label: 'Voir sur GitHub', href: 'https://github.com/lpeyr/www' }],
+    }
 ];
