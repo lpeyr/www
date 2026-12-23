@@ -1,0 +1,25 @@
+---
+interface Props {
+    startDate?: string;
+    endDate?: string;
+}
+
+const { startDate, endDate } = Astro.props;
+---
+
+{(startDate || endDate) && (
+    <dl class="project-dates" aria-label="Dates du projet">
+        {startDate && (
+            <div>
+                <dt>Début</dt>
+                <dd>{startDate}</dd>
+            </div>
+        )}
+        {endDate && (
+            <div>
+                <dt>Fin</dt>
+                <dd>{endDate}</dd>
+            </div>
+        )}
+    </dl>
+)}

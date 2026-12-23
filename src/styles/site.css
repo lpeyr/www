@@ -412,6 +412,34 @@ nav {
     margin-bottom: 22px;
 }
 
+.project-dates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.5rem;
+    margin: 0 0 1.5rem;
+    padding-left: 1rem;
+    border-left: 2px solid var(--accent);
+    text-align: left;
+}
+
+.project-dates div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.35rem;
+}
+
+.project-dates dt {
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.project-dates dd {
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-weight: 580;
+}
+
 .reading > p:not(.category),
 .detail p {
     text-align: justify;

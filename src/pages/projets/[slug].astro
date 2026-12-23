@@ -1,5 +1,6 @@
 ---
 import ProjectGallery from '../../components/ProjectGallery.astro';
+import ProjectDates from '../../components/ProjectDates.astro';
 import Layout from '../../layouts/Layout.astro';
 import { projects } from '../../data/projects';
 import { withBase } from '../../data/utils';
@@ -19,6 +20,7 @@ const { project } = Astro.props;
         </p>
         <h1>{project.title}</h1>
         <p class="lead">{project.summary}</p>
+        <ProjectDates startDate={project.startDate} endDate={project.endDate} />
         <ProjectGallery images={project.images ?? []} />
         {project.sections?.map(({ title, content }) => (
             <section class="detail">

@@ -1,5 +1,5 @@
-import type {ImageMetadata} from 'astro';
-import {siaUrl} from './portfolio';
+import type { ImageMetadata } from 'astro';
+import { siaUrl } from './portfolio';
 import adhesionScreen1 from '../assets/adhesion/screen1.png';
 import adhesionScreen2 from '../assets/adhesion/screen2.png';
 import adhesionScreen3 from '../assets/adhesion/screen3.png';
@@ -29,6 +29,8 @@ export interface Project {
     category: (typeof categories)[number];
     featured?: boolean;
     summary: string;
+    startDate?: string;
+    endDate?: string;
     technologies?: string[];
     images?: ProjectImage[];
     sections?: { title: string; content: string | string[] }[];
@@ -42,6 +44,7 @@ export const projects: Project[] = [
         category: 'Associatif',
         featured: true,
         summary: 'Une plateforme e-commerce sur mesure qui fédère les boutiques en ligne des 7 INSA de France.',
+        startDate: '2025',
         technologies: [
             'Next.js',
             'TypeScript',
@@ -54,9 +57,9 @@ export const projects: Project[] = [
             'Portainer',
         ],
         links: [
-            {label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/insashop/'},
-            {label: 'insashop.fr', href: 'https://insashop.fr'},
-            {label: 'Site du SIA', href: siaUrl},
+            { label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/insashop/' },
+            { label: 'insashop.fr', href: 'https://insashop.fr' },
+            { label: 'Site du SIA', href: siaUrl },
         ],
         sections: [
             {
@@ -91,6 +94,7 @@ export const projects: Project[] = [
         category: 'Associatif',
         featured: true,
         summary: 'L’adhésion à la Vie Associative et l’inscription au Week-End d’Intégration, entièrement en ligne.',
+        startDate: '2024',
         technologies: ['Next.js', 'Angular', 'Django REST Framework', 'Keycloak', 'Up2Pay'],
         images: [
             {
@@ -115,9 +119,9 @@ export const projects: Project[] = [
             },
         ],
         links: [
-            {label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/Adhesion/'},
-            {label: 'adhesion.asso-insa-lyon.fr', href: 'https://adhesion.asso-insa-lyon.fr'},
-            {label: 'Site du SIA', href: siaUrl},
+            { label: 'Code sur GitLab', href: 'https://gitlab.com/sia-insa-lyon/BdEINSALyon/Adhesion/' },
+            { label: 'adhesion.asso-insa-lyon.fr', href: 'https://adhesion.asso-insa-lyon.fr' },
+            { label: 'Site du SIA', href: siaUrl },
         ],
         sections: [
             {
@@ -143,6 +147,8 @@ export const projects: Project[] = [
         category: 'Académique',
         featured: true,
         summary: 'Une solution de suivi de la marche : semelles instrumentées, base de données et application web.',
+        startDate: 'Mars 2026',
+        endDate: 'Juin 2026',
         technologies: ['Next.js', 'MariaDB', 'Docker Compose', 'Arduino', 'LoRa'],
         images: [
             {
@@ -162,8 +168,8 @@ export const projects: Project[] = [
             },
         ],
         links: [
-            {label: 'GitHub', href: 'https://github.com/lpeyr/p2i/'},
-            {label: 'Rapport du projet', href: 'https://github.com/lpeyr/p2i/raw/refs/heads/main/presentation.pptx'},
+            { label: 'GitHub', href: 'https://github.com/lpeyr/p2i/' },
+            { label: 'Rapport du projet', href: 'https://github.com/lpeyr/p2i/raw/refs/heads/main/presentation.pptx' },
         ],
         sections: [
             {
@@ -191,7 +197,7 @@ export const projects: Project[] = [
                     'Machine Learning pour l’analyse des données de marche.',
                 ],
             },
-            {title: 'Licence', content: 'MIT'},
+            { title: 'Licence', content: 'MIT' },
         ],
     },
     {
@@ -202,6 +208,8 @@ export const projects: Project[] = [
         featured: true,
         summary:
             'Une application Tkinter pour gérer les repas et les régimes alimentaires, avec génération de menus et calcul des apports nutritionnels.',
+        startDate: 'Avril 2026',
+        endDate: 'Juin 2026',
         technologies: ['Tkinter', 'Python', 'Sérialisation JSON'],
         sections: [
             {
@@ -231,6 +239,7 @@ export const projects: Project[] = [
         category: 'Open source',
         summary:
             'C’est avec elles que j’ai commencé à programmer. Je les ai développées principalement en VB.NET avec Windows Forms et en C# avec WPF.',
+        startDate: '2017',
         images: [
             {
                 src: it9,
@@ -256,13 +265,15 @@ export const projects: Project[] = [
             },
         ],
         technologies: ['VB.NET', 'Windows Forms', 'C#', 'WPF', '.NET'],
-        links: [{label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation'}],
+        links: [{ label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation' }],
     },
     {
         slug: 'ai',
         title: 'Synapsy Write',
         category: 'Open source',
         summary: "Générateur de document propulsé par l'IA Générative.",
+        startDate: '2023',
+        endDate: '2024',
         images: [
             {
                 src: synapsy,
@@ -283,13 +294,15 @@ export const projects: Project[] = [
             },
         ],
         technologies: ['Next.js', 'OpenAI API', 'Claude API', 'Mistral API'],
-        links: [{label: 'Voir sur GitHub', href: 'https://github.com/synapsy-ai/write'}],
+        links: [{ label: 'Voir sur GitHub', href: 'https://github.com/synapsy-ai/write' }],
     },
     {
         slug: 'gavilya',
         title: 'Gavilya',
         category: 'Open source',
-        summary: "Lanceur unifié de jeux vidéo pour Windows, qui réunit les jeux Steam, UWP et Win32.",
+        summary: 'Lanceur unifié de jeux vidéo pour Windows, qui réunit les jeux Steam, UWP et Win32.',
+        startDate: '2020',
+        endDate: '2025',
         images: [
             {
                 src: gavilya1,
@@ -299,31 +312,31 @@ export const projects: Project[] = [
             {
                 src: gavilya2,
                 alt: "Capture d'écran de la page de jeu de Gavilya, avec la jaquette, la description et les informations du jeu.",
-                caption: "Page de jeu de Gavilya, avec la jaquette, la description et les informations du jeu.",
+                caption: 'Page de jeu de Gavilya, avec la jaquette, la description et les informations du jeu.',
             },
             {
                 src: gavilya3,
-                alt: "Gavilya supporte les thèmes personnalisés.",
-                caption: "Gavilya supporte les thèmes personnalisés",
+                alt: 'Gavilya supporte les thèmes personnalisés.',
+                caption: 'Gavilya supporte les thèmes personnalisés',
             },
         ],
         sections: [
             {
                 title: 'Contexte',
                 content:
-                    "Gavilya est un lanceur unifié de jeux vidéo pour Windows, conçu pour simplifier la gestion d'une bibliothèque dispersée entre plusieurs sources. Qu'ils viennent de Steam, de la plateforme UWP (Xbox/Microsoft Store) ou qu'il s'agisse d'applications Win32 classiques, les jeux sont réunis dans une interface unique, organisée et personnalisable. Période de développement actif : 2020-2025",
+                    "Gavilya est un lanceur unifié de jeux vidéo pour Windows, conçu pour simplifier la gestion d'une bibliothèque dispersée entre plusieurs sources. Qu'ils viennent de Steam, de la plateforme UWP (Xbox/Microsoft Store) ou qu'il s'agisse d'applications Win32 classiques, les jeux sont réunis dans une interface unique, organisée et personnalisable.",
             },
             {
                 title: 'Fonctionnalités',
                 content: [
-                    "Intégration des jeux Steam, UWP et Win32, pour les ajouter et les lancer depuis un seul endroit, quelle que soit leur origine.",
-                    "Récupération des jaquettes, des dates de sortie et des descriptions grâce à la base de données RAWG.io.",
+                    'Intégration des jeux Steam, UWP et Win32, pour les ajouter et les lancer depuis un seul endroit, quelle que soit leur origine.',
+                    'Récupération des jaquettes, des dates de sortie et des descriptions grâce à la base de données RAWG.io.',
                     "Profils multiples, qui permettent de passer d'une sélection de jeux à une autre sans réorganiser sa bibliothèque.",
                     "Thèmes pour adapter l'apparence du lanceur à ses goûts.",
                     "Étiquettes personnalisées, par exemple par genre ou style de jeu, pour s'y retrouver plus rapidement.",
-                    "Plusieurs vues : jeux récents, liste complète ou regroupement par étiquettes.",
-                    "Recherche par mot-clé ou nom partiel, pratique dans une grande bibliothèque.",
-                    "Statistiques de jeu, avec le temps passé sur chaque titre et la mise en avant des jeux les plus joués.",
+                    'Plusieurs vues : jeux récents, liste complète ou regroupement par étiquettes.',
+                    'Recherche par mot-clé ou nom partiel, pratique dans une grande bibliothèque.',
+                    'Statistiques de jeu, avec le temps passé sur chaque titre et la mise en avant des jeux les plus joués.',
                 ],
             },
             {
@@ -334,8 +347,8 @@ export const projects: Project[] = [
         ],
         technologies: ['C#', '.NET', 'WPF', 'MVVM', 'API REST de RAWG.io', 'PowerShell'],
         links: [
-            {label: 'Voir le site de Gavilya', href: 'https://gavilya.leocorporation.dev'},
-            {label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation/Gavilya'},
+            { label: 'Voir le site de Gavilya', href: 'https://gavilya.leocorporation.dev' },
+            { label: 'Voir sur GitHub', href: 'https://github.com/Leo-Corporation/Gavilya' },
         ],
     },
     {
@@ -343,6 +356,7 @@ export const projects: Project[] = [
         title: 'Portfolio',
         category: 'Open source',
         summary: "Mon site personnel, développé avec l'aide d'un agent de code et hébergé sur GitHub Pages.",
+        startDate: 'décembre 2026',
         sections: [
             {
                 title: 'Contexte',
@@ -357,9 +371,9 @@ export const projects: Project[] = [
             {
                 title: 'Choix de conception',
                 content: [
-                    "Un site statique, simple à héberger et rapide à charger.",
+                    'Un site statique, simple à héberger et rapide à charger.',
                     "Une mise en page sobre, avec le bleu comme couleur d'accent.",
-                    "Un contenu séparé des composants, pour pouvoir ajouter un projet sans toucher à la mise en page.",
+                    'Un contenu séparé des composants, pour pouvoir ajouter un projet sans toucher à la mise en page.',
                 ],
             },
             {
@@ -370,5 +384,5 @@ export const projects: Project[] = [
         ],
         technologies: ['Astro', 'TypeScript', 'GitHub Pages', 'JetBrains Air', 'GPT 6.2 Astra'],
         links: [{ label: 'Voir sur GitHub', href: 'https://github.com/lpeyr/www' }],
-    }
+    },
 ];
